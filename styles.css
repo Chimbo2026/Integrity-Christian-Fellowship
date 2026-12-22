@@ -26,3 +26,8 @@ footer{background:var(--plum-dark);color:#f7f1e7}.footer-inner{display:flex;alig
 .brand-logo img{width:100%;height:100%;object-fit:contain;display:block}
 footer .brand-logo{background:white}
 @media(max-width:700px){.brand-logo{width:40px;height:48px}}
+.leadership-feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(28px,5vw,72px)}
+.leadership-feature>img{display:block;width:100%;height:auto;border-radius:14px;background:#100b14}
+.leadership-copy p:not(.eyebrow){color:var(--muted);font-size:18px}
+.leadership-copy .text-link{display:inline-block;margin-top:8px}
+@media(max-width:700px){.leadership-feature{grid-template-columns:1fr;gap:22px}}
