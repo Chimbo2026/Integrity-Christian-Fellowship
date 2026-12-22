@@ -31,3 +31,6 @@ footer .brand-logo{background:white}
 .leadership-copy p:not(.eyebrow){color:var(--muted);font-size:18px}
 .leadership-copy .text-link{display:inline-block;margin-top:8px}
 @media(max-width:700px){.leadership-feature{grid-template-columns:1fr;gap:22px}}
+.leadership-feature{grid-template-columns:minmax(0,320px) 1fr;gap:clamp(24px,4vw,56px)}
+.leadership-feature>img{width:100%;max-width:320px}
+@media(max-width:700px){.leadership-feature{grid-template-columns:1fr;gap:18px}.leadership-feature>img{max-width:250px}}
