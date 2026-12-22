@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#f7f1fc">
 <meta name="description" content="Visit Integrity Christian Fellowship at Hillcrest Recreation Hall. Explore worship times, prayer meetings, discipleship and fellowship.">
 <title>Integrity Christian Fellowship | Welcome</title>
+<link rel="icon" type="image/png" href="assets/church-logo.png">
 <link rel="stylesheet" href="styles.css">
 <script src="config.js" defer></script>
 <script src="app.js" defer></script>
@@ -25,10 +26,10 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="header" id="home">
 <div class="nav-wrap">
-<a class="brand" href="#home" aria-label="Integrity Christian Fellowship home"><span class="brand-mark"><svg class="icon"><use href="#mark"/></svg></span><span class="brand-text"><strong data-name>Integrity</strong><small>CHRISTIAN FELLOWSHIP</small></span></a>
+<a class="brand" href="#home" aria-label="Integrity Christian Fellowship home"><span class="brand-logo"><img src="assets/church-logo.png" alt="" width="50" height="60"></span><span class="brand-text"><strong data-name>Integrity</strong><small>CHRISTIAN FELLOWSHIP</small></span></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><svg class="icon"><use href="#menu"/></svg></button>
 <nav id="navigation" aria-label="Main navigation">
-<a class="active" href="#home">Home</a><a href="#visit">Visit</a><a href="#schedule">Schedule</a><a href="#about">About</a><a href="#teaching">Teaching</a><a href="#community">Community</a>
+<a class="active" href="#home">Home</a><a href="#visit">Visit</a><a href="#schedule">Schedule</a><a href="#about">About</a><a href="#teaching">Teaching</a><a href="#ministries">Ministries</a>
 <a class="button nav-cta" href="#visit">Plan a visit</a>
 </nav>
 </div>
@@ -91,6 +92,17 @@
 <section class="section" id="teaching"><div class="section-heading"><p class="eyebrow"><span class="rule"></span> TEACHING</p><h2>Explore the Word.</h2><p>Explore a Scripture reflection inspired by our vision of renewal and transformation.</p></div>
 <div class="teaching-card"><img src="assets/bible.jpg" alt="Illustrative photograph of an open Bible in warm sunlight"><div class="teaching-copy"><p class="eyebrow">SCRIPTURE REFLECTION · MATTHEW 5:13–16</p><h3>Let your light shine</h3><p>Jesus calls his followers to be salt and light, living faithfully in ways that point others toward God.</p><details><summary>Read the reflection</summary><p>Read Matthew 5:13–16 and Isaiah 60:1–2. Consider how prayer, integrity and practical service can make your faith visible in your family and community.</p></details></div></div>
 </section>
+<section class="section" id="ministries">
+<div class="section-heading"><p class="eyebrow"><span class="rule"></span> SERVING TOGETHER</p><h2>Church ministries.</h2><p>Our church plan brings together ministries for prayer, discipleship, fellowship and community care.</p></div>
+<div class="group-grid">
+<article><h3>Prayer</h3><p>Coordinates intercession and prayer gatherings for the church.</p></article>
+<article><h3>Praise &amp; worship</h3><p>Supports congregational worship, rehearsals and spiritual growth in the worship team.</p></article>
+<article><h3>Youth, teens &amp; Sunday school</h3><p>Encourages children and young people to grow in Scripture and participate in church life.</p></article>
+<article><h3>Men, ladies &amp; couples</h3><p>Creates opportunities for prayer, fellowship and marriage enrichment.</p></article>
+<article><h3>Missions</h3><p>Supports evangelism, outreach and follow-up with visitors.</p></article>
+<article><h3>Hands of Mercy</h3><p>Coordinates practical care and encouragement for people in need.</p></article>
+</div><a class="button secondary" href="#contact">Ask about a ministry</a>
+</section>
 <section class="community-section" id="community"><div class="section"><div class="section-heading"><p class="eyebrow"><span class="rule"></span> 2026–2030 DIRECTION</p><h2>Our ministry priorities.</h2><p>Our strategic plan sets a direction for spiritual growth, family life and service. Ask the church team about current opportunities to participate.</p></div>
 <div class="group-grid">
 <article><h3>Spiritual formation</h3><p>Build a prayerful church rooted in Scripture through teaching and seasons of focused prayer.</p></article>
@@ -100,7 +112,7 @@
 <article><h3>Integrity and governance</h3><p>Strengthen clear responsibilities, transparent reporting and accountable ministry practices.</p></article>
 <article><h3>Stewardship</h3><p>Plan responsibly for resources and improved spaces that support worship and ministry.</p></article>
 </div><a class="button secondary" href="#contact">Ask about ministries</a></div></section>
-<section class="section contact-section" id="contact"><div><p class="eyebrow"><span class="rule"></span> GET IN TOUCH</p><h2>We’d love to hear from you.</h2><p>Have a question or prayer request? Reach out to the church team.</p><div id="contact-links"></div><details><summary>Online giving</summary><p>Giving details will be shared once verified by the church.</p><a id="giving-link" class="text-link" hidden target="_blank" rel="noopener noreferrer">Visit secure giving page</a></details></div>
+<section class="section contact-section" id="contact"><div><p class="eyebrow"><span class="rule"></span> GET IN TOUCH</p><h2>We’d love to hear from you.</h2><p>Have a question, prayer request or need an appointment? Call or email the church team.</p><div id="contact-links"></div><details><summary>Online giving</summary><p>Giving details will be shared once verified by the church.</p><a id="giving-link" class="text-link" hidden target="_blank" rel="noopener noreferrer">Visit secure giving page</a></details></div>
 <form id="contact-form"><label for="kind">What is this about?</label><select id="kind" name="kind"><option>General question</option><option>Prayer request</option><option>Plan a visit</option><option>Joining a group</option><option>Request an appointment</option><option>Online intercessions</option></select>
 <label for="visitor-name">Your name</label><input id="visitor-name" name="name" autocomplete="name" required>
 <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required>
@@ -108,6 +120,6 @@
 <button class="button" type="submit">Prepare message</button><p id="form-status" role="status" class="form-status">Contact details will be added when available. You can prepare and copy a message in the meantime.</p><button type="button" class="text-link" id="copy-message" hidden>Copy message</button></form>
 </section>
 </main>
-<footer><div class="footer-inner"><a class="brand" href="#home"><span class="brand-mark"><svg class="icon"><use href="#mark"/></svg></span><span class="brand-text"><strong data-name>Integrity</strong><small>CHRISTIAN FELLOWSHIP</small></span></a><p>Unity, revival and mission.</p><div class="footer-links"><a href="#contact">Contact</a><a href="#home">Back to top ↑</a></div></div></footer>
+<footer><div class="footer-inner"><a class="brand" href="#home"><span class="brand-logo"><img src="assets/church-logo.png" alt="" width="50" height="60"></span><span class="brand-text"><strong data-name>Integrity</strong><small>CHRISTIAN FELLOWSHIP</small></span></a><p>Unity, revival and mission.</p><div class="footer-links"><a href="#contact">Contact</a><a href="#home">Back to top ↑</a></div></div></footer>
 </body>
 </html>

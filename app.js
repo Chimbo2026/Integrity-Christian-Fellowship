@@ -81,7 +81,7 @@
   const form = document.querySelector('#contact-form');
   const status = document.querySelector('#form-status');
   const copy = document.querySelector('#copy-message');
-  if (config.email) status.textContent = 'Prepare an email to the church team for review before sending.';
+  if (config.email) status.textContent = 'This opens your email app with a draft for you to review and send.';
   form.addEventListener('submit', event => {
     event.preventDefault();
     const data = new FormData(form);
