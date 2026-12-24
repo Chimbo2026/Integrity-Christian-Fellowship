@@ -58,3 +58,9 @@ footer .brand-logo{background:white}
 .children-gallery figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:12px;background:#eee0fb}
 .children-gallery figcaption{color:var(--muted);font-size:14px;padding-top:8px}
 @media(max-width:700px){.children-gallery{grid-template-columns:1fr;gap:14px}.children-gallery-heading{grid-column:auto}.children-gallery-heading h3{font-size:27px}}
+.anniversary-feature{margin:44px 0 24px}
+.anniversary-feature h3{font-size:32px;margin:0 0 18px}
+.anniversary-feature figure{margin:0;max-width:820px}
+.anniversary-feature figure img{display:block;width:100%;height:auto;border-radius:12px;background:#eee0fb}
+.anniversary-feature figcaption{color:var(--muted);font-size:14px;padding-top:8px}
+@media(max-width:700px){.anniversary-feature h3{font-size:27px}}
