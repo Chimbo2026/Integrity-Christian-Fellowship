@@ -46,3 +46,9 @@ footer .brand-logo{background:white}
 .worship-gallery figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:12px;background:#eee0fb}
 .worship-gallery figcaption{color:var(--muted);font-size:14px;padding-top:8px}
 @media(max-width:700px){.worship-gallery{grid-template-columns:1fr;gap:14px}.worship-gallery-heading{grid-column:auto}.worship-gallery-heading h3{font-size:27px}}
+.ladies-gallery{margin:36px 0 24px}
+.ladies-gallery-heading h3{font-size:32px;margin-bottom:16px}
+.ladies-gallery figure{margin:0;max-width:720px}
+.ladies-gallery figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:12px;background:#eee0fb}
+.ladies-gallery figcaption{color:var(--muted);font-size:14px;padding-top:8px}
+@media(max-width:700px){.ladies-gallery-heading h3{font-size:27px}}
