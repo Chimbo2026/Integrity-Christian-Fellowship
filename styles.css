@@ -52,3 +52,9 @@ footer .brand-logo{background:white}
 .ladies-gallery figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:12px;background:#eee0fb}
 .ladies-gallery figcaption{color:var(--muted);font-size:14px;padding-top:8px}
 @media(max-width:700px){.ladies-gallery-heading h3{font-size:27px}}
+.children-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:36px 0 24px}
+.children-gallery-heading{grid-column:1/-1}.children-gallery-heading h3{font-size:32px;margin-bottom:0}
+.children-gallery figure{margin:0;min-width:0}
+.children-gallery figure img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:12px;background:#eee0fb}
+.children-gallery figcaption{color:var(--muted);font-size:14px;padding-top:8px}
+@media(max-width:700px){.children-gallery{grid-template-columns:1fr;gap:14px}.children-gallery-heading{grid-column:auto}.children-gallery-heading h3{font-size:27px}}
